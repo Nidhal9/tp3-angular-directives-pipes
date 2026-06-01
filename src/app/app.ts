@@ -1,12 +1,15 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { ProduitsComponent } from './produits/produits';
+import { TachesComponent } from './taches/taches';
+import { InscriptionComponent } from './inscription/inscription';
+import { PipesDemoComponent } from './pipes-demo/pipes-demo';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css'],
+  standalone: true,
+  imports: [CommonModule, ProduitsComponent, TachesComponent, InscriptionComponent, PipesDemoComponent]
 })
-export class App {
-  protected readonly title = signal('tp3-directives-pipes');
-}
+export class AppComponent {}

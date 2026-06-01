@@ -1,0 +1,19 @@
+<div class="produits">
+  <h2>📦 TP1 : Liste des produits</h2>
+
+  <div class="filtre">
+    <button (click)="afficherTous = true">Tous</button>
+    <button (click)="afficherTous = false">Disponibles seulement</button>
+  </div>
+
+  <div class="liste">
+    <div *ngFor="let p of produitsAffiches" class="carte">
+      <h3>{{ p.nom }}</h3>
+      <p>Prix : {{ p.prix }} DT</p>
+      <div *ngIf="p.disponible; else rupture" class="badge stock">✅ En stock</div>
+      <ng-template #rupture>
+        <div class="badge rupture">❌ Rupture</div>
+      </ng-template>
+    </div>
+  </div>
+</div>

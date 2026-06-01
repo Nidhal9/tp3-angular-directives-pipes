@@ -1,0 +1,6 @@
+.taches { padding: 16px; border: 1px solid #ddd; border-radius: 8px; margin: 16px 0; }
+.carte-tache { padding: 12px; margin-bottom: 12px; border-radius: 8px; }
+.termine { background: #4CAF50; color: white; }
+.en-cours { background: #FF9800; color: white; }
+.a-faire { background: #2196F3; color: white; }
+button { margin-top: 8px; padding: 6px 12px; cursor: pointer; border: none; border-radius: 4px; }

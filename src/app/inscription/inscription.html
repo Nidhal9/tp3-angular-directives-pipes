@@ -1,0 +1,32 @@
+<div class="inscription">
+  <h2>📝 TP3 : Formulaire d'inscription</h2>
+
+  <div class="formulaire">
+    <label>Nom :</label>
+    <input type="text" [(ngModel)]="user.nom" />
+
+    <label>Email :</label>
+    <input type="email" [(ngModel)]="user.email" />
+
+    <label>Âge :</label>
+    <input type="number" [(ngModel)]="user.age" />
+    <div *ngIf="user.age < 18 && user.age > 0" class="erreur">Âge minimum : 18 ans</div>
+
+    <label>Pays :</label>
+    <select [(ngModel)]="user.pays">
+      <option value="tunisie">Tunisie</option>
+      <option value="france">France</option>
+      <option value="italie">Italie</option>
+    </select>
+
+    <button (click)="soumettre()" [disabled]="!estValide">S'inscrire</button>
+  </div>
+
+  <div class="apercu">
+    <h3>Aperçu :</h3>
+    <p>Nom : {{ user.nom || '-' }}</p>
+    <p>Email : {{ user.email || '-' }}</p>
+    <p>Âge : {{ user.age || '-' }}</p>
+    <p>Pays : {{ user.pays }}</p>
+  </div>
+</div>

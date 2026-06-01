@@ -1,0 +1,12 @@
+<div class="pipes-demo">
+  <h2>🔧 TP4 : Pipes intégrés + personnalisé</h2>
+
+  <h3>Pipes intégrés :</h3>
+  <p>Date : {{ today | date:'fullDate':'':'fr' }}</p>
+  <p>Prix : {{ prix | currency:'EUR' }}</p>
+  <p>Nom : {{ nom | uppercase }}</p>
+  <p>Taux : {{ taux | percent }}</p>
+
+  <h3>Pipe personnalisé (temps écoulé) :</h3>
+  <p>Date exemple : {{ dateExemple | tempsEcoule }}</p>
+</div>

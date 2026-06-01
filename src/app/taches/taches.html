@@ -1,0 +1,12 @@
+<div class="taches">
+  <h2>✅ TP2 : Gestion des tâches</h2>
+
+  <div *ngFor="let t of taches" class="carte-tache"
+       [ngClass]="t.statut"
+       [ngStyle]="getBordureStyle(t.priorite)">
+    <h3>{{ t.titre }}</h3>
+    <p>Statut : {{ t.statut }}</p>
+    <p>Priorité : {{ t.priorite }}</p>
+    <button (click)="changerStatut(t)">Changer statut</button>
+  </div>
+</div>
